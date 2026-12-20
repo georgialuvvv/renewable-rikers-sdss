@@ -1,0 +1,6 @@
+S01_Baseline: all metrics match; Python/JS cells identical; original QGIS map cells identical
+S02.1_Energy_WRRF: all metrics match; Python/JS cells identical
+S03.1_Community_WRRF: all metrics match; Python/JS cells identical
+S04_Energy_NOWRRF: all metrics match; Python/JS cells identical; original QGIS map cells identical
+S05_Community_NOWRRF: all metrics match; Python/JS cells identical
+PASS: all five archived scenario summaries; two reference maps; all 5 Python/JS allocations.
